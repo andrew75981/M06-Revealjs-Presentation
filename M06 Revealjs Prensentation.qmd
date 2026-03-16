@@ -1,0 +1,36 @@
+---
+title: "M06 Revealjs Presentation"
+format: html
+editor: visual
+---
+
+```         
+
+
+## Introduction
+
+This presentation demonstrates how data wrangling tools in R can be used to clean and organize datasets before performing analysis.
+
+## Tidyverse
+
+The Tidyverse provides tools such as:
+
+- dplyr
+- tidyr
+- ggplot2
+
+These tools help transform and clean datasets efficiently.
+
+## Example Code
+
+```{r}
+library(dplyr)
+
+mtcars %>%
+  group_by(cyl) %>%
+  summarise(avg_mpg = mean(mpg))
+```
+
+## Conclusion
+
+Data wrangling is an important part of the data science process because it prepares datasets for analysis and visualization.
